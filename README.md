@@ -1,5 +1,33 @@
 # Boutique Manager
 
+Kommerzielle Verwaltungsanwendung zur Verfolgung von Verkäufen, Kasse und Lager eines Geschäfts.
+
+## Was macht das Projekt
+- Erfassung von Verkäufen und Kassenoperationen
+- Verfolgung von Produkten und Lagermengen
+- Zahlungsmanagement: Bargeld, Orange Money, Wave und Bankkarte
+- Einsicht in Operationen und eingenommene Beträge
+- Verfolgung von Lagereingängen und -ausgängen
+
+## Verwendete Technologien
+- PHP
+- MySQL
+- HTML / CSS / JavaScript
+- XAMPP
+
+## Wie man das Projekt startet
+1. Ordner in C:/xampp/htdocs/ legen
+2. Apache und MySQL in XAMPP starten
+3. http://localhost/boutique_manager öffnen
+
+Entwickelt von Adja Coumba Laye Fall.
+
+---
+
+## Version Française
+
+# Boutique Manager
+
 Application de gestion commerciale pour suivre les ventes, la caisse et le stock d'une boutique.
 
 ## Ce que fait le projet
