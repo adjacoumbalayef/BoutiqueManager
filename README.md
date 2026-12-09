@@ -2,6 +2,10 @@
 
 Kommerzielle Verwaltungsanwendung zur Verfolgung von Verkäufen, Kasse und Lager eines Geschäfts.
 
+# Blick
+<img width="1345" height="635" alt="bm" src="https://github.com/user-attachments/assets/66cd83d7-97f1-4ab2-b79a-3fd3ebfab76b" />
+
+
 ## Was macht das Projekt
 - Erfassung von Verkäufen und Kassenoperationen
 - Verfolgung von Produkten und Lagermengen
